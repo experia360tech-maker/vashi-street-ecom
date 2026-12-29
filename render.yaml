@@ -1,0 +1,66 @@
+services:
+  - type: web
+    name: vashi-street-api
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    autoDeployTrigger: "off"
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+
+    envVars:
+      - key: APP_ENV
+        value: production
+
+      - key: APP_DEBUG
+        value: "false"
+
+      - key: APP_KEY
+        sync: false
+
+      - key: SHOP_CURRENCY
+        value: INR
+
+      - key: APP_NAME
+        value: "Vashi Street"
+
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://prernaingale501-bit.github.io
+
+      - key: FRONTEND_WEBSITE_URL
+        value: https://prernaingale501-bit.github.io/Vashi-street/
+
+      - key: LOG_CHANNEL
+        value: stderr
+
+      - key: DB_CONNECTION
+        value: mysql
+
+      - key: DB_HOST
+        sync: false
+
+      - key: DB_PORT
+        value: "4000"
+
+      - key: DB_DATABASE
+        value: vashi_street_ecom
+
+      - key: DB_USERNAME
+        sync: false
+
+      - key: DB_PASSWORD
+        sync: false
+
+      - key: MYSQL_ATTR_SSL_CA
+        value: /etc/ssl/certs/ca-certificates.crt
+
+      - key: SESSION_DRIVER
+        value: file
+
+      - key: CACHE_STORE
+        value: file
+
+      - key: QUEUE_CONNECTION
+        value: sync

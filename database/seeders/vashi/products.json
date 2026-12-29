@@ -1,0 +1,168 @@
+[
+    {
+        "id": "p101",
+        "name": "Sunday linen shirt",
+        "parent": "Clothing",
+        "category": "Tops",
+        "brand": "Sunday Studio",
+        "description": "100% European flax linen · Sizes: XS, S, M, L · Colors: Oat, Sage",
+        "images": [
+            "p101"
+        ],
+        "source": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 1890,
+        "originalPrice": 2290,
+        "stock": 22
+    },
+    {
+        "id": "p102",
+        "name": "Little gold everyday hoops",
+        "parent": "Jewellery",
+        "category": "Earrings",
+        "brand": "Mira Made",
+        "description": "Recycled brass · 14k gold plated · Colors: Gold",
+        "images": [
+            "p102"
+        ],
+        "source": "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 990,
+        "stock": 45
+    },
+    {
+        "id": "p103",
+        "name": "The just-right weekender",
+        "parent": "Bags",
+        "category": "Shoulder bags",
+        "brand": "Sunday Studio",
+        "description": "Recycled vegan leather · Colors: Cocoa, Black",
+        "images": [
+            "p103"
+        ],
+        "source": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 2490,
+        "stock": 11
+    },
+    {
+        "id": "p104",
+        "name": "A softer kind of knit",
+        "parent": "Clothing",
+        "category": "Knitwear",
+        "brand": "Sunday Studio",
+        "description": "70% organic cotton · 30% recycled yarn · Sizes: S, M, L · Colors: Sage, Cream",
+        "images": [
+            "p104"
+        ],
+        "source": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 2190,
+        "stock": 16
+    },
+    {
+        "id": "p105",
+        "name": "The daily glow balm",
+        "parent": "Beauty",
+        "category": "Skincare",
+        "brand": "Glow Habit",
+        "description": "Plant-derived ingredients · recyclable glass · Colors: Clear",
+        "images": [
+            "p105"
+        ],
+        "source": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 790,
+        "stock": 38
+    },
+    {
+        "id": "p106",
+        "name": "The forever little chain",
+        "parent": "Jewellery",
+        "category": "Necklaces",
+        "brand": "Mira Made",
+        "description": "Recycled brass · 14k gold plated · Colors: Gold",
+        "images": [
+            "p106"
+        ],
+        "source": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 1290,
+        "stock": 31
+    },
+    {
+        "id": "p108",
+        "name": "The everything tote",
+        "parent": "Bags",
+        "category": "Totes",
+        "brand": "Mira Made",
+        "description": "Recycled cotton canvas · Colors: Sage, Natural",
+        "images": [
+            "p108"
+        ],
+        "source": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 1790,
+        "stock": 29
+    },
+    {
+        "id": "p109",
+        "name": "A little colour scarf",
+        "parent": "Accessories",
+        "category": "Scarves",
+        "brand": "Mira Made",
+        "description": "Recycled satin · Colors: Lilac, Pink",
+        "images": [
+            "p109"
+        ],
+        "source": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 690,
+        "stock": 42
+    },
+    {
+        "id": "p110",
+        "name": "The no-plans linen dress",
+        "parent": "Clothing",
+        "category": "Dresses",
+        "brand": "Sunday Studio",
+        "description": "55% linen · 45% organic cotton · Sizes: XS, S, M, L · Colors: Rose, Oat",
+        "images": [
+            "p110"
+        ],
+        "source": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 2890,
+        "stock": 13
+    },
+    {
+        "id": "p111",
+        "name": "The slow-morning candle",
+        "parent": "Home Decor",
+        "category": "Candles",
+        "brand": "Glow Habit",
+        "description": "Soy wax · reusable glass vessel · Colors: Fig",
+        "images": [
+            "p111"
+        ],
+        "source": "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=84",
+        "status": "approved",
+        "price": 1190,
+        "stock": 24
+    },
+    {
+        "id": "p112",
+        "name": "Petal tint cheek colour",
+        "parent": "Beauty",
+        "category": "Makeup",
+        "brand": "Glow Habit",
+        "description": "Vegan formula · recyclable compact · Colors: Petal, Rose",
+        "images": [
+            "p112"
+        ],
+        "source": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=84",
+        "status": "pending",
+        "price": 850,
+        "stock": 9
+    }
+]
